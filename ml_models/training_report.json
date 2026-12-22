@@ -1,0 +1,53 @@
+{
+  "dataset": "C:\\Users\\Deepalakshmi\\Downloads\\ClaimWise-AI-feature-anomaly-detection (1)\\ClaimWise-AI-feature-anomaly-detection\\sample_data\\claimwise_anomaly_detection_2000_records.csv",
+  "records": 2000,
+  "normal_count": 1920,
+  "anomaly_count": 80,
+  "model": "extra_trees",
+  "split": "60% train / 20% validation / 20% untouched test; batch-level duplicate features computed label-free across the supplied batch",
+  "threshold_selected_on_validation": 0.12333333333333334,
+  "test_accuracy": 0.965,
+  "test_precision_anomaly": 0.5416666666666666,
+  "test_recall_anomaly": 0.8125,
+  "test_f1_anomaly": 0.65,
+  "test_pr_auc": 0.7101008077570578,
+  "test_roc_auc": 0.9867350260416666,
+  "confusion_matrix_labels_0_1": [
+    [
+      373,
+      11
+    ],
+    [
+      3,
+      13
+    ]
+  ],
+  "classification_report": {
+    "Normal": {
+      "precision": 0.9920212765957447,
+      "recall": 0.9713541666666666,
+      "f1-score": 0.9815789473684211,
+      "support": 384.0
+    },
+    "Anomaly": {
+      "precision": 0.5416666666666666,
+      "recall": 0.8125,
+      "f1-score": 0.65,
+      "support": 16.0
+    },
+    "accuracy": 0.965,
+    "macro avg": {
+      "precision": 0.7668439716312057,
+      "recall": 0.8919270833333333,
+      "f1-score": 0.8157894736842106,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.9740070921985816,
+      "recall": 0.965,
+      "f1-score": 0.9683157894736842,
+      "support": 400.0
+    }
+  },
+  "warning": "Synthetic-data benchmark only; not evidence of real-world fraud detection performance."
+}
